@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+}
+
+#root {
+  height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  margin: 10px;
+}
